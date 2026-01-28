@@ -1,0 +1,10 @@
+{
+  "name": "nano-banana-pro",
+  "version": "1.0.0",
+  "description": "AI image generation skill using Google's Gemini models (Flash for speed, Pro for quality). Generate custom images for frontend designs, illustrations, icons, and more.",
+  "author": {
+    "name": "shangzy-coder"
+  },
+  "license": "MIT",
+  "keywords": ["image-generation", "gemini", "ai", "frontend", "design"]
+}

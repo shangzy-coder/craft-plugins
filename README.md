@@ -1,6 +1,6 @@
 # Craft Plugins
 
-shangzy-coder's Claude Code plugins collection.
+shangzy-coder's Claude Code plugins collection (marketplace).
 
 ## Plugins
 
@@ -17,15 +17,36 @@ Documentation management toolkit based on the Diataxis framework.
 - Update specific documents (`/docs update`)
 - View documentation status (`/docs status`)
 
+### nano-banana-pro
+
+AI image generation skill using Google's Gemini models.
+
+**Features:**
+- Generate images with Gemini Flash (fast) or Pro (high-quality)
+- Support for reference images for style guidance
+- Multiple aspect ratios and resolutions (up to 4K with Pro)
+- Integration with frontend design workflows
+
 ## Installation
 
-### Option 1: Local Development
+### Option 1: Marketplace (Recommended)
+
+```bash
+# Add marketplace
+/plugin marketplace add shangzy-coder/craft-plugins
+
+# Install specific plugin
+/plugin install docs-toolkit@craft-plugins
+/plugin install nano-banana-pro@craft-plugins
+```
+
+### Option 2: Local Development
 
 ```bash
 claude --plugin-dir /path/to/craft-plugins
 ```
 
-### Option 2: User-level Installation
+### Option 3: User-level Installation
 
 Add to `~/.claude/settings.json`:
 
@@ -35,21 +56,9 @@ Add to `~/.claude/settings.json`:
 }
 ```
 
-### Option 3: Marketplace Distribution
-
-After pushing to GitHub:
-
-```bash
-# Add marketplace
-/plugin marketplace add shangzy-coder/craft-plugins
-
-# Install plugin
-/plugin install docs-toolkit@craft-plugins
-```
-
 ## Usage
 
-Once installed, use the skill with the namespace prefix:
+### docs-toolkit
 
 ```
 /docs-toolkit:docs init
@@ -59,6 +68,12 @@ Once installed, use the skill with the namespace prefix:
 /docs-toolkit:docs sync
 /docs-toolkit:docs update docs/reference/api.md
 /docs-toolkit:docs status
+```
+
+### nano-banana-pro
+
+```
+/nano-banana-pro:generate "A minimalist logo design"
 ```
 
 ## License

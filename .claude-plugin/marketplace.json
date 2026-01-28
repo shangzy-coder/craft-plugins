@@ -4,11 +4,19 @@
   "owner": {
     "name": "shangzy-coder"
   },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
   "plugins": [
     {
       "name": "docs-toolkit",
       "description": "Documentation management toolkit based on Diataxis framework",
-      "source": "."
+      "source": "docs-toolkit"
+    },
+    {
+      "name": "nano-banana-pro",
+      "description": "AI image generation using Google's Gemini models",
+      "source": "nano-banana-pro"
     }
   ]
 }

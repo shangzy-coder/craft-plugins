@@ -1,0 +1,10 @@
+{
+  "name": "docs-toolkit",
+  "version": "1.0.0",
+  "description": "Documentation management toolkit - Initialize docs structure, generate CHANGELOG, check quality, sync and update documentation. Based on Diataxis framework.",
+  "author": {
+    "name": "shangzy-coder"
+  },
+  "license": "MIT",
+  "keywords": ["documentation", "changelog", "diataxis", "technical-writing"]
+}

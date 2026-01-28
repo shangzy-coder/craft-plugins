@@ -1,0 +1,14 @@
+{
+  "name": "craft-plugins",
+  "description": "shangzy-coder's Claude Code plugins collection",
+  "owner": {
+    "name": "shangzy-coder"
+  },
+  "plugins": [
+    {
+      "name": "docs-toolkit",
+      "description": "Documentation management toolkit based on Diataxis framework",
+      "source": "."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "docsDir": "docs",
+  "language": "auto",
+  "changelog": {
+    "path": "CHANGELOG.md",
+    "language": "en"
+  },
+  "structure": {
+    "tutorials": "tutorials",
+    "guides": "guides",
+    "reference": "reference",
+    "explanations": "explanations"
+  },
+  "style": {
+    "secondPerson": {
+      "zh": "你",
+      "en": "you"
+    },
+    "avoidPatterns": {
+      "zh": ["用户", "使用者", "应该被", "将会", "请参阅"],
+      "en": ["the user", "users", "should be", "will be", "please refer to"]
+    }
+  },
+  "check": {
+    "ignorePatterns": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**"
+    ],
+    "customRules": []
+  }
+}
